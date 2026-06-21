@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<w:ftr xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+  <w:tbl>
+    <w:tblPr>
+      <w:tblW w:w="0" w:type="auto"/>
+      <w:tblBorders>
+        <w:bottom w:val="single" w:sz="12" w:space="0" w:color="4472C4"/>
+      </w:tblBorders>
+      <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/>
+    </w:tblPr>
+    <w:tblGrid>
+      <w:gridCol w:w="4359"/>
+      <w:gridCol w:w="2378"/>
+      <w:gridCol w:w="3118"/>
+    </w:tblGrid>
+    <w:tr w:rsidR="00291EDD" w:rsidRPr="004638F6" w14:paraId="5FBADFB0" w14:textId="77777777" w:rsidTr="00C13BFA">
+      <w:tc>
+        <w:tcPr>
+          <w:tcW w:w="9855" w:type="dxa"/>
+          <w:gridSpan w:val="3"/>
+          <w:tcBorders>
+            <w:bottom w:val="single" w:sz="12" w:space="0" w:color="4472C4"/>
+          </w:tcBorders>
+        </w:tcPr>
+        <w:tbl>
+          <w:tblPr>
+            <w:tblW w:w="10271" w:type="dxa"/>
+            <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/>
+          </w:tblPr>
+          <w:tblGrid>
+            <w:gridCol w:w="2567"/>
+            <w:gridCol w:w="2568"/>
+            <w:gridCol w:w="2568"/>
+            <w:gridCol w:w="2568"/>
+          </w:tblGrid>
+          <w:tr w:rsidR="00291EDD" w:rsidRPr="004638F6" w14:paraId="0AA99E89" w14:textId="77777777" w:rsidTr="00C13BFA">
+            <w:tc>
+              <w:tcPr>
+                <w:tcW w:w="2567" w:type="dxa"/>
+              </w:tcPr>
+              <w:p w14:paraId="1972DDF3" w14:textId="77777777" w:rsidR="00291EDD" w:rsidRPr="00C13BFA" w:rsidRDefault="00291EDD" w:rsidP="00291EDD">
+                <w:pPr>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Century Gothic" w:hAnsi="Century Gothic" w:cs="Tahoma"/>
+                    <w:b/>
+                    <w:color w:val="2F5496"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:lang w:val="en-US"/>
+                  </w:rPr>
+                </w:pPr>
+                <w:r w:rsidRPr="00C13BFA">
+                  <w:rPr>
+                    <w:rFonts w:ascii="Century Gothic" w:hAnsi="Century Gothic" w:cs="Tahoma"/>
+                    <w:b/>
+                    <w:color w:val="2F5496"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:lang w:val="en-US"/>
+                  </w:rPr>
+                  <w:t>For you and planet blue</w:t>
+                </w:r>
+              </w:p>
+            </w:tc>
+            <w:tc>
+              <w:tcPr>
+                <w:tcW w:w="2568" w:type="dxa"/>
+              </w:tcPr>
+              <w:p w14:paraId="66B975F6" w14:textId="77777777" w:rsidR="00291EDD" w:rsidRPr="00C13BFA" w:rsidRDefault="00291EDD" w:rsidP="00291EDD">
+                <w:pPr>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Century Gothic" w:hAnsi="Century Gothic" w:cs="Tahoma"/>
+                    <w:b/>
+                    <w:color w:val="2F5496"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:lang w:val="en-US"/>
+                  </w:rPr>
+                </w:pPr>
+              </w:p>
+            </w:tc>
+            <w:tc>
+              <w:tcPr>
+                <w:tcW w:w="2568" w:type="dxa"/>
+              </w:tcPr>
+              <w:p w14:paraId="73EF5187" w14:textId="77777777" w:rsidR="00291EDD" w:rsidRPr="00C13BFA" w:rsidRDefault="00291EDD" w:rsidP="00291EDD">
+                <w:pPr>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Century Gothic" w:hAnsi="Century Gothic" w:cs="Tahoma"/>
+                    <w:b/>
+                    <w:color w:val="2F5496"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:lang w:val="en-US"/>
+                  </w:rPr>
+                </w:pPr>
+              </w:p>
+            </w:tc>
+            <w:tc>
+              <w:tcPr>
+                <w:tcW w:w="2568" w:type="dxa"/>
+              </w:tcPr>
+              <w:p w14:paraId="3F17AF37" w14:textId="77777777" w:rsidR="00291EDD" w:rsidRPr="00C13BFA" w:rsidRDefault="00291EDD" w:rsidP="00291EDD">
+                <w:pPr>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Century Gothic" w:hAnsi="Century Gothic" w:cs="Tahoma"/>
+                    <w:b/>
+                    <w:color w:val="2F5496"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:lang w:val="en-US"/>
+                  </w:rPr>
+                </w:pPr>
+              </w:p>
+            </w:tc>
+          </w:tr>
+        </w:tbl>
+        <w:p w14:paraId="2833A12C" w14:textId="77777777" w:rsidR="00291EDD" w:rsidRPr="00C13BFA" w:rsidRDefault="00291EDD" w:rsidP="00291EDD">
+          <w:pPr>
+            <w:pStyle w:val="Pieddepage"/>
+            <w:rPr>
+              <w:lang w:val="en-US"/>
+            </w:rPr>
+          </w:pPr>
+        </w:p>
+      </w:tc>
+    </w:tr>
+    <w:tr w:rsidR="00291EDD" w:rsidRPr="00F7141D" w14:paraId="372AABF7" w14:textId="77777777" w:rsidTr="00C13BFA">
+      <w:tc>
+        <w:tcPr>
+          <w:tcW w:w="4786" w:type="dxa"/>
+          <w:tcBorders>
+            <w:top w:val="single" w:sz="12" w:space="0" w:color="4472C4"/>
+          </w:tcBorders>
+          <w:vAlign w:val="center"/>
+        </w:tcPr>
+        <w:p w14:paraId="1F244073" w14:textId="77777777" w:rsidR="007A645A" w:rsidRPr="007A645A" w:rsidRDefault="007A645A" w:rsidP="007A645A">
+          <w:pPr>
+            <w:spacing w:before="120" w:line="240" w:lineRule="auto"/>
+            <w:rPr>
+              <w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:cs="Aptos"/>
+              <w:sz w:val="10"/>
+            </w:rPr>
+          </w:pPr>
+          <w:r w:rsidRPr="007A645A">
+            <w:rPr>
+              <w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:cs="Aptos"/>
+              <w:b/>
+              <w:bCs/>
+              <w:sz w:val="10"/>
+            </w:rPr>
+            <w:t>BWT Pharma &amp; Biotech France S.A.S</w:t>
+          </w:r>
+          <w:r w:rsidRPr="007A645A">
+            <w:rPr>
+              <w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:cs="Aptos"/>
+              <w:sz w:val="10"/>
+            </w:rPr>
+            <w:t>. au Capital de 971 940 €</w:t>
+          </w:r>
+        </w:p>
+        <w:p w14:paraId="4CC949A1" w14:textId="77777777" w:rsidR="007A645A" w:rsidRPr="007A645A" w:rsidRDefault="007A645A" w:rsidP="007A645A">
+          <w:pPr>
+            <w:spacing w:line="240" w:lineRule="auto"/>
+            <w:rPr>
+              <w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:cs="Aptos"/>
+              <w:sz w:val="10"/>
+            </w:rPr>
+          </w:pPr>
+          <w:r w:rsidRPr="007A645A">
+            <w:rPr>
+              <w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:cs="Aptos"/>
+              <w:sz w:val="10"/>
+            </w:rPr>
+            <w:t>Siège social : 103 Rue Charles Michels - 93200 Saint- Denis - France</w:t>
+          </w:r>
+        </w:p>
+        <w:p w14:paraId="611A74C3" w14:textId="77777777" w:rsidR="007A645A" w:rsidRPr="007A645A" w:rsidRDefault="007A645A" w:rsidP="007A645A">
+          <w:pPr>
+            <w:spacing w:line="240" w:lineRule="auto"/>
+            <w:rPr>
+              <w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:cs="Aptos"/>
+              <w:sz w:val="10"/>
+            </w:rPr>
+          </w:pPr>
+          <w:r w:rsidRPr="007A645A">
+            <w:rPr>
+              <w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:cs="Aptos"/>
+              <w:sz w:val="10"/>
+            </w:rPr>
+            <w:t>937 803 229 RCS BOBIGNY – SIRET : 93780322900015 – NAF 2829B</w:t>
+          </w:r>
+        </w:p>
+        <w:p w14:paraId="4EFE3D6C" w14:textId="77777777" w:rsidR="007A645A" w:rsidRPr="007A645A" w:rsidRDefault="007A645A" w:rsidP="007A645A">
+          <w:pPr>
+            <w:spacing w:line="240" w:lineRule="auto"/>
+            <w:rPr>
+              <w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:cs="Aptos"/>
+              <w:sz w:val="10"/>
+            </w:rPr>
+          </w:pPr>
+          <w:r w:rsidRPr="007A645A">
+            <w:rPr>
+              <w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:cs="Aptos"/>
+              <w:sz w:val="10"/>
+            </w:rPr>
+            <w:t>BNP PARISBAS – IBAN : FR76 3000 4025 1100 0116 9753 968 – BIC : BNPAFRPPXXX</w:t>
+          </w:r>
+        </w:p>
+        <w:p w14:paraId="0A87373F" w14:textId="77777777" w:rsidR="00291EDD" w:rsidRPr="00C13BFA" w:rsidRDefault="007A645A" w:rsidP="007A645A">
+          <w:pPr>
+            <w:pStyle w:val="Pieddepage"/>
+            <w:spacing w:after="120"/>
+            <w:rPr>
+              <w:lang w:val="en-US"/>
+            </w:rPr>
+          </w:pPr>
+          <w:r w:rsidRPr="007A645A">
+            <w:rPr>
+              <w:rFonts w:ascii="Aptos" w:hAnsi="Aptos" w:cs="Aptos"/>
+              <w:sz w:val="10"/>
+            </w:rPr>
+            <w:t>N° IDENTIFICATION TVA : FR68937803229</w:t>
+          </w:r>
+        </w:p>
+      </w:tc>
+      <w:tc>
+        <w:tcPr>
+          <w:tcW w:w="2642" w:type="dxa"/>
+          <w:tcBorders>
+            <w:top w:val="single" w:sz="12" w:space="0" w:color="4472C4"/>
+            <w:right w:val="single" w:sz="12" w:space="0" w:color="4472C4"/>
+          </w:tcBorders>
+          <w:vAlign w:val="center"/>
+        </w:tcPr>
+        <w:p w14:paraId="005F2BA8" w14:textId="77777777" w:rsidR="00291EDD" w:rsidRPr="00C13BFA" w:rsidRDefault="00291EDD" w:rsidP="00C13BFA">
+          <w:pPr>
+            <w:pStyle w:val="Pieddepage"/>
+            <w:spacing w:before="120" w:after="120"/>
+            <w:jc w:val="center"/>
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:lang w:val="en-US"/>
+            </w:rPr>
+          </w:pPr>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:t xml:space="preserve">Page </w:t>
+          </w:r>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:b/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:fldChar w:fldCharType="begin"/>
+          </w:r>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:b/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:instrText>PAGE</w:instrText>
+          </w:r>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:b/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:fldChar w:fldCharType="separate"/>
+          </w:r>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:b/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:t>1</w:t>
+          </w:r>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:b/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:fldChar w:fldCharType="end"/>
+          </w:r>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:t xml:space="preserve"> sur </w:t>
+          </w:r>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:b/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:fldChar w:fldCharType="begin"/>
+          </w:r>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:b/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:instrText>NUMPAGES</w:instrText>
+          </w:r>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:b/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:fldChar w:fldCharType="separate"/>
+          </w:r>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:b/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:t>2</w:t>
+          </w:r>
+          <w:r w:rsidRPr="00C13BFA">
+            <w:rPr>
+              <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+              <w:b/>
+              <w:sz w:val="16"/>
+              <w:szCs w:val="16"/>
+            </w:rPr>
+            <w:fldChar w:fldCharType="end"/>
+          </w:r>
+        </w:p>
+      </w:tc>
+      <w:tc>
+        <w:tcPr>
+          <w:tcW w:w="2427" w:type="dxa"/>
+          <w:tcBorders>
+            <w:top w:val="single" w:sz="12" w:space="0" w:color="4472C4"/>
+            <w:left w:val="single" w:sz="12" w:space="0" w:color="4472C4"/>
+            <w:bottom w:val="single" w:sz="12" w:space="0" w:color="4472C4"/>
+          </w:tcBorders>
+          <w:vAlign w:val="center"/>
+        </w:tcPr>
+        <w:p w14:paraId="5E1A6F3F" w14:textId="77777777" w:rsidR="00291EDD" w:rsidRPr="00C13BFA" w:rsidRDefault="004638F6" w:rsidP="00C13BFA">
+          <w:pPr>
+            <w:pStyle w:val="Pieddepage"/>
+            <w:spacing w:before="120" w:after="120"/>
+            <w:jc w:val="center"/>
+            <w:rPr>
+              <w:lang w:val="en-US"/>
+            </w:rPr>
+          </w:pPr>
+          <w:r>
+            <w:rPr>
+              <w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:cs="Tahoma"/>
+              <w:noProof/>
+              <w:sz w:val="10"/>
+              <w:lang w:eastAsia="fr-FR"/>
+            </w:rPr>
+            <w:pict w14:anchorId="47E882DD">
+              <v:shapetype id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
+                <v:stroke joinstyle="miter"/>
+                <v:formulas>
+                  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+                  <v:f eqn="sum @0 1 0"/>
+                  <v:f eqn="sum 0 0 @1"/>
+                  <v:f eqn="prod @2 1 2"/>
+                  <v:f eqn="prod @3 21600 pixelWidth"/>
+                  <v:f eqn="prod @3 21600 pixelHeight"/>
+                  <v:f eqn="sum @0 0 1"/>
+                  <v:f eqn="prod @6 1 2"/>
+                  <v:f eqn="prod @7 21600 pixelWidth"/>
+                  <v:f eqn="sum @8 21600 0"/>
+                  <v:f eqn="prod @7 21600 pixelHeight"/>
+                  <v:f eqn="sum @10 21600 0"/>
+                </v:formulas>
+                <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+                <o:lock v:ext="edit" aspectratio="t"/>
+              </v:shapetype>
+              <v:shape id="Image 20" o:spid="_x0000_i1025" type="#_x0000_t75" style="width:30.75pt;height:28.5pt;visibility:visible">
+                <v:imagedata r:id="rId1" o:title=""/>
+              </v:shape>
+            </w:pict>
+          </w:r>
+          <w:r>
+            <w:rPr>
+              <w:rFonts w:ascii="Arial" w:hAnsi="Arial"/>
+              <w:noProof/>
+              <w:lang w:eastAsia="fr-FR"/>
+            </w:rPr>
+            <w:pict w14:anchorId="3DF13280">
+              <v:shape id="Image 21" o:spid="_x0000_i1026" type="#_x0000_t75" style="width:33pt;height:28.5pt;visibility:visible">
+                <v:imagedata r:id="rId2" o:title="Logo ISO 45001"/>
+              </v:shape>
+            </w:pict>
+          </w:r>
+        </w:p>
+      </w:tc>
+    </w:tr>
+  </w:tbl>
+  <w:p w14:paraId="7B13F00E" w14:textId="77777777" w:rsidR="000A7CA1" w:rsidRPr="00291EDD" w:rsidRDefault="000A7CA1" w:rsidP="00291EDD">
+    <w:pPr>
+      <w:pStyle w:val="Pieddepage"/>
+    </w:pPr>
+  </w:p>
+</w:ftr>

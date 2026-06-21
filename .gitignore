@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+frontend/dist/
+
+# Database (vit sur la seedbox via volume Docker - ne jamais committer)
+backend/data/db.sqlite
+backend/data/db.sqlite-shm
+backend/data/db.sqlite-wal
+
+# Generated output
+output/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env
+.env
+.env.local

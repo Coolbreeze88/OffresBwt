@@ -1,0 +1,12 @@
+services:
+  offres:
+    build: .
+    ports:
+      - "3099:3000"
+    volumes:
+      - ./backend/data:/app/backend/data
+      - C:\Users\Nico\Downloads:/app/output
+    environment:
+      - PORT=3000
+      - OUTPUT_DIR=/app/output
+    restart: unless-stopped

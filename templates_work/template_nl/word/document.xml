@@ -1,0 +1,2504 @@
+<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+  <w:body>
+    <w:p w14:paraId="4822D95D" w14:textId="77777777" w:rsidR="00A14F8B" w:rsidRPr="00C13BFA" w:rsidRDefault="00A14F8B" w:rsidP="00325336">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="4395"/>
+        </w:tabs>
+        <w:ind w:left="-567" w:firstLine="141"/>
+        <w:jc w:val="right"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+        <w:sectPr w:rsidR="00A14F8B" w:rsidRPr="00C13BFA" w:rsidSect="00EB1BAD">
+          <w:headerReference w:type="even" r:id="rId7"/>
+          <w:headerReference w:type="default" r:id="rId8"/>
+          <w:footerReference w:type="even" r:id="rId9"/>
+          <w:footerReference w:type="default" r:id="rId10"/>
+          <w:headerReference w:type="first" r:id="rId11"/>
+          <w:footerReference w:type="first" r:id="rId12"/>
+          <w:pgSz w:w="11906" w:h="16838"/>
+          <w:pgMar w:top="539" w:right="849" w:bottom="851" w:left="1418" w:header="539" w:footer="346" w:gutter="0"/>
+          <w:pgNumType w:start="1"/>
+          <w:cols w:space="708"/>
+          <w:titlePg/>
+          <w:docGrid w:linePitch="360"/>
+        </w:sectPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="7BF9985D" w14:textId="77777777" w:rsidR="00A14F8B" w:rsidRPr="00C13BFA" w:rsidRDefault="006A2B82" w:rsidP="00A54C17">
+      <w:pPr>
+        <w:ind w:left="142"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Direction des Ventes Internationales</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="31572C8F" w14:textId="77777777" w:rsidR="00AE1F00" w:rsidRPr="00C13BFA" w:rsidRDefault="00AE1F00" w:rsidP="00A54C17">
+      <w:pPr>
+        <w:ind w:left="142"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>103 rue Charles Michels</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="78553EB1" w14:textId="77777777" w:rsidR="00AE1F00" w:rsidRPr="00C13BFA" w:rsidRDefault="00AE1F00" w:rsidP="00A54C17">
+      <w:pPr>
+        <w:ind w:left="142"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>93206 SAINT-DENIS cedex</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7952F6D8" w14:textId="77777777" w:rsidR="007D6888" w:rsidRPr="00C13BFA" w:rsidRDefault="007D6888" w:rsidP="00A54C17">
+      <w:pPr>
+        <w:ind w:left="142"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>FRANCE</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7ED4C80F" w14:textId="77777777" w:rsidR="003B587E" w:rsidRPr="00C13BFA" w:rsidRDefault="00365D6E" w:rsidP="00A54C17">
+      <w:pPr>
+        <w:ind w:left="142"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Tel :</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      <w:tab/><w:t>+33 1 49 22 46 86</w:t></w:r>
+      
+      
+      
+      
+    </w:p>
+    <w:p w14:paraId="440BD093" w14:textId="77777777" w:rsidR="00A14F8B" w:rsidRPr="009B51A4" w:rsidRDefault="00365D6E" w:rsidP="00A54C17">
+      <w:pPr>
+        <w:ind w:left="142"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Fax :</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      <w:tab/></w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t>+33 1 49 22 45 30</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p w14:paraId="144D6B40" w14:textId="77777777" w:rsidR="00B4214A" w:rsidRPr="009B51A4" w:rsidRDefault="00B4214A" w:rsidP="00B4214A">
+      <w:pPr>
+        <w:ind w:left="-426" w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="7918338A" w14:textId="77777777" w:rsidR="001877DB" w:rsidRPr="009B51A4" w:rsidRDefault="00F13263" w:rsidP="00365530">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="851"/>
+        </w:tabs>
+        <w:ind w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:br w:type="column"/>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="307E254D" w14:textId="77777777" w:rsidR="002E5046" w:rsidRPr="009B51A4" w:rsidRDefault="002E5046" w:rsidP="00565A06">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="851"/>
+        </w:tabs>
+        <w:ind w:left="426" w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="7269D1A9" w14:textId="77777777" w:rsidR="002E5046" w:rsidRPr="009B51A4" w:rsidRDefault="002E5046" w:rsidP="00565A06">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="851"/>
+        </w:tabs>
+        <w:ind w:left="426" w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="609D46AA" w14:textId="77777777" w:rsidR="00A14F8B" w:rsidRPr="00592AC9" w:rsidRDefault="00592AC9" w:rsidP="00F61BE6">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="851"/>
+        </w:tabs>
+        <w:ind w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t xml:space="preserve">{{CLIENT_NAME}} </w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w14:paraId="0CACD4C8" w14:textId="77777777" w:rsidR="00A14F8B" w:rsidRPr="00592AC9" w:rsidRDefault="00CE21BE" w:rsidP="00F61BE6">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="851"/>
+        </w:tabs>
+        <w:ind w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t>{{CLIENT_ADDRESS}}</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p w14:paraId="5D6BBB25" w14:textId="77777777" w:rsidR="00A14F8B" w:rsidRPr="009B51A4" w:rsidRDefault="00592AC9" w:rsidP="00F61BE6">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="851"/>
+        </w:tabs>
+        <w:ind w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t>{{CLIENT_POSTAL_CITY}}</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="08F76704" w14:textId="77777777" w:rsidR="002E5046" w:rsidRPr="00C13BFA" w:rsidRDefault="00CE21BE" w:rsidP="00F61BE6">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="851"/>
+        </w:tabs>
+        <w:ind w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>{{CLIENT_COUNTRY}}</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="73BA4A11" w14:textId="77777777" w:rsidR="00B41D92" w:rsidRPr="00C13BFA" w:rsidRDefault="00B41D92" w:rsidP="00F61BE6">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="851"/>
+        </w:tabs>
+        <w:ind w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="4CB873B3" w14:textId="77777777" w:rsidR="00002D72" w:rsidRPr="00C13BFA" w:rsidRDefault="00002D72" w:rsidP="003C7B29">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="142"/>
+          <w:tab w:val="left" w:pos="284"/>
+        </w:tabs>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="5B3B67E0" w14:textId="77777777" w:rsidR="00146EB2" w:rsidRPr="00C13BFA" w:rsidRDefault="00146EB2" w:rsidP="003C7B29">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="142"/>
+          <w:tab w:val="left" w:pos="284"/>
+        </w:tabs>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:sectPr w:rsidR="00146EB2" w:rsidRPr="00C13BFA" w:rsidSect="00EB1BAD">
+          <w:type w:val="continuous"/>
+          <w:pgSz w:w="11906" w:h="16838"/>
+          <w:pgMar w:top="709" w:right="849" w:bottom="851" w:left="851" w:header="964" w:footer="346" w:gutter="0"/>
+          <w:cols w:num="2" w:space="708" w:equalWidth="0">
+            <w:col w:w="4742" w:space="457"/>
+            <w:col w:w="4438"/>
+          </w:cols>
+          <w:titlePg/>
+          <w:docGrid w:linePitch="360"/>
+        </w:sectPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="110CF204" w14:textId="0EF8D7BD" w:rsidR="007C3248" w:rsidRPr="00C13BFA" w:rsidRDefault="0001243D" w:rsidP="00D0767A">
+      <w:pPr>
+        <w:ind w:left="4678" w:right="-144"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>{{DATE_LINE}}</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p w14:paraId="38AD3DAC" w14:textId="77777777" w:rsidR="007C3248" w:rsidRPr="00C13BFA" w:rsidRDefault="007C3248" w:rsidP="00C327A7">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="851"/>
+        </w:tabs>
+        <w:ind w:left="142" w:right="-144"/>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="6923CE7E" w14:textId="77777777" w:rsidR="00CB145F" w:rsidRPr="00C13BFA" w:rsidRDefault="00CB145F" w:rsidP="00C327A7">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="851"/>
+        </w:tabs>
+        <w:ind w:left="142" w:right="-144"/>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="1DB59DE7" w14:textId="72DA8DC1" w:rsidR="002E5046" w:rsidRPr="00C13BFA" w:rsidRDefault="002E5046" w:rsidP="002E5046">
+      <w:pPr>
+        <w:ind w:left="-426" w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Klant referentie</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>:</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>{{CLIENT_REFERENCE}}</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w14:paraId="5B77707F" w14:textId="77777777" w:rsidR="00FA33B2" w:rsidRPr="00C13BFA" w:rsidRDefault="00FA33B2" w:rsidP="002E5046">
+      <w:pPr>
+        <w:ind w:left="-426" w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="1023A037" w14:textId="4462DAD2" w:rsidR="002E5046" w:rsidRPr="00C13BFA" w:rsidRDefault="002E5046" w:rsidP="002E5046">
+      <w:pPr>
+        <w:ind w:left="-426" w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Offerte num :</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> {{OFFER_FULL_NUMBER}}</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p w14:paraId="41C61CEC" w14:textId="77777777" w:rsidR="00864C5D" w:rsidRPr="00C13BFA" w:rsidRDefault="00EE4441" w:rsidP="00C5284B">
+      <w:pPr>
+        <w:ind w:left="-426" w:right="-645"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>(Gebruik deze nummer op alle communicatie)</w:t>
+      </w:r>
+      
+      
+      
+    </w:p>
+    <w:p w14:paraId="68505363" w14:textId="77777777" w:rsidR="00B522C0" w:rsidRPr="00C13BFA" w:rsidRDefault="00B522C0" w:rsidP="00036E55">
+      <w:pPr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="142"/>
+          <w:tab w:val="left" w:pos="284"/>
+        </w:tabs>
+        <w:ind w:right="-144"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="6C9BEC02" w14:textId="6FAE7C42" w:rsidR="00FE5C81" w:rsidRPr="00C13BFA" w:rsidRDefault="00136540" w:rsidP="00291EDD">
+      <w:pPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:ind w:left="-425" w:right="-142"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> {{GREETING}}</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w14:paraId="34B9E9E9" w14:textId="77777777" w:rsidR="004A0279" w:rsidRPr="00C13BFA" w:rsidRDefault="004A0279" w:rsidP="00291EDD">
+      <w:pPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:ind w:left="-425" w:right="-142"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="5B4F59BF" w14:textId="77777777" w:rsidR="008D62C0" w:rsidRPr="00C13BFA" w:rsidRDefault="00FE5C81" w:rsidP="00291EDD">
+      <w:pPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:ind w:left="-425" w:right="-142"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>{{BODY_TEXT}}</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p w14:paraId="0E32E6E1" w14:textId="77777777" w:rsidR="00FE5C81" w:rsidRPr="00C13BFA" w:rsidRDefault="008D62C0" w:rsidP="00291EDD">
+      <w:pPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:ind w:left="-425" w:right="-142"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="51D00E31" w14:textId="77777777" w:rsidR="00F44508" w:rsidRPr="00C13BFA" w:rsidRDefault="00036E55" w:rsidP="00291EDD">
+      <w:pPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:ind w:left="-425" w:right="-142"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Wij staan tot uw beschikking voor al uw technische en commerciële vragen.</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w14:paraId="35BD6071" w14:textId="77777777" w:rsidR="00F44508" w:rsidRPr="00C13BFA" w:rsidRDefault="00F44508" w:rsidP="00291EDD">
+      <w:pPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:ind w:left="-425" w:right="-142"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="3D29A572" w14:textId="77777777" w:rsidR="00F44508" w:rsidRPr="00C13BFA" w:rsidRDefault="00F44508" w:rsidP="00291EDD">
+      <w:pPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:ind w:left="-425" w:right="-142"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>{{CLOSING}}</w:t>
+      </w:r>
+      
+      
+      
+    </w:p>
+    <w:p w14:paraId="01BCCA74" w14:textId="77777777" w:rsidR="007B4454" w:rsidRPr="00C13BFA" w:rsidRDefault="007B4454" w:rsidP="00A54C17">
+      <w:pPr>
+        <w:ind w:left="-426" w:right="-144"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="42AF74EB" w14:textId="77777777" w:rsidR="00A30B15" w:rsidRPr="00C13BFA" w:rsidRDefault="00A30B15" w:rsidP="007B4454">
+      <w:pPr>
+        <w:ind w:right="-144"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="60253EBA" w14:textId="77777777" w:rsidR="00F44508" w:rsidRPr="00C13BFA" w:rsidRDefault="004A2A47" w:rsidP="00924C9B">
+      <w:pPr>
+        <w:ind w:left="4820" w:right="-144" w:hanging="1"/>
+        <w:outlineLvl w:val="0"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Nicolas ALBRECHT</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0FE450DF" w14:textId="77777777" w:rsidR="000E0F8F" w:rsidRPr="00C13BFA" w:rsidRDefault="004A2A47" w:rsidP="00924C9B">
+      <w:pPr>
+        <w:ind w:left="4820" w:right="-144" w:hanging="1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Support Technique Externe</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="44FF32AF" w14:textId="77777777" w:rsidR="00FC6BD6" w:rsidRPr="00C13BFA" w:rsidRDefault="00706566" w:rsidP="00924C9B">
+      <w:pPr>
+        <w:ind w:left="4820" w:right="-144" w:hanging="1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="de-DE"/>
+        </w:rPr>
+      </w:pPr>
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="de-DE"/>
+        </w:rPr>
+        <w:t>e-mail : nicolas.albrecht@bwt-pharma.com</w:t>
+      </w:r>
+      
+      
+      
+    </w:p>
+    <w:p w14:paraId="0D483BD8" w14:textId="77777777" w:rsidR="00036E55" w:rsidRPr="00C13BFA" w:rsidRDefault="00036E55" w:rsidP="00036E55">
+      <w:pPr>
+        <w:ind w:left="4963" w:right="-144" w:firstLine="709"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="272C7FE6" w14:textId="77777777" w:rsidR="00036E55" w:rsidRPr="00C13BFA" w:rsidRDefault="00036E55" w:rsidP="00036E55">
+      <w:pPr>
+        <w:ind w:left="4963" w:right="-144" w:firstLine="709"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="71335765" w14:textId="77777777" w:rsidR="00C21E30" w:rsidRPr="00C13BFA" w:rsidRDefault="00C21E30" w:rsidP="00286FC2">
+      <w:pPr>
+        <w:ind w:right="-144"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:color w:val="002060"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="59ACAA69" w14:textId="77777777" w:rsidR="00736A2C" w:rsidRDefault="008D4B05" w:rsidP="00BA2D74">
+      <w:pPr>
+        <w:ind w:right="-144"/>
+        <w:jc w:val="right"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+        <w:br w:type="page"/>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="50126D90" w14:textId="77777777" w:rsidR="00325336" w:rsidRPr="00C13BFA" w:rsidRDefault="00325336" w:rsidP="00BA2D74">
+      <w:pPr>
+        <w:ind w:right="-144"/>
+        <w:jc w:val="right"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="6E020AF8" w14:textId="0D54BD84" w:rsidR="00864C5D" w:rsidRPr="00C13BFA" w:rsidRDefault="00C327A7" w:rsidP="00FC6BD6">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="0"/>
+          <w:tab w:val="left" w:pos="284"/>
+        </w:tabs>
+        <w:ind w:left="-284" w:right="-286"/>
+        <w:jc w:val="right"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:color w:val="0B5294"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:u w:val="single"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:color w:val="0B5294"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:tab/>
+      <w:tab/><w:tab/></w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>(Offerte num :</w:t>
+      </w:r>
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> {{OFFER_FULL_NUMBER}}</w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>)</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5F6BCE3E" w14:textId="77777777" w:rsidR="00FC6BD6" w:rsidRPr="00C13BFA" w:rsidRDefault="00FC6BD6" w:rsidP="0073207C">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="-284" w:right="-286"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="45D40DFE" w14:textId="77777777" w:rsidR="005C2826" w:rsidRPr="00C13BFA" w:rsidRDefault="00C327A7" w:rsidP="0073207C">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="-284" w:right="-286"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:color w:val="0B5294"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:u w:val="single"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:color w:val="0B5294"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:tab/>
+      <w:tab/><w:tab/><w:tab/><w:tab/></w:r>
+      
+      
+      
+      
+    </w:p>
+    <w:p w14:paraId="7329B192" w14:textId="77777777" w:rsidR="000A7CA1" w:rsidRPr="00C13BFA" w:rsidRDefault="000A7CA1" w:rsidP="003739DE">
+      <w:pPr>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="10473" w:type="dxa"/>
+        <w:tblInd w:w="-442" w:type="dxa"/>
+        <w:tblLayout w:type="fixed"/>
+        <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="1650"/>
+        <w:gridCol w:w="4620"/>
+        <w:gridCol w:w="990"/>
+        <w:gridCol w:w="1430"/>
+        <w:gridCol w:w="1783"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00BA2D74" w:rsidRPr="00C13BFA" w14:paraId="6AC23B41" w14:textId="77777777" w:rsidTr="00C13BFA">
+        <w:trPr>
+          <w:trHeight w:val="454"/>
+          <w:tblHeader/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1650" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="218E2840" w14:textId="77777777" w:rsidR="003739DE" w:rsidRPr="00C13BFA" w:rsidRDefault="003739DE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="18"/>
+                <w:szCs w:val="18"/>
+              </w:rPr>
+            </w:pPr>
+            <w:bookmarkStart w:id="0" w:name="QuoDT"/>
+            <w:bookmarkEnd w:id="0"/>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="18"/>
+                <w:szCs w:val="18"/>
+              </w:rPr>
+              <w:t>Artikel num</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4620" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="65AADC9D" w14:textId="77777777" w:rsidR="003739DE" w:rsidRPr="00C13BFA" w:rsidRDefault="003739DE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="18"/>
+                <w:szCs w:val="18"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="18"/>
+                <w:szCs w:val="18"/>
+              </w:rPr>
+              <w:t>Omschrijving</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="990" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="66DE6A2B" w14:textId="77777777" w:rsidR="003739DE" w:rsidRPr="00C13BFA" w:rsidRDefault="003739DE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="18"/>
+                <w:szCs w:val="18"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="18"/>
+                <w:szCs w:val="18"/>
+              </w:rPr>
+              <w:t>Aantal</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1430" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="7D9BEC7A" w14:textId="77777777" w:rsidR="003739DE" w:rsidRPr="00C13BFA" w:rsidRDefault="003739DE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="18"/>
+                <w:szCs w:val="18"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="18"/>
+                <w:szCs w:val="18"/>
+              </w:rPr>
+              <w:t>Eenheidsprijs excl. (€)</w:t>
+            </w:r>
+            
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1783" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="61CC03FF" w14:textId="77777777" w:rsidR="003739DE" w:rsidRPr="00C13BFA" w:rsidRDefault="003739DE" w:rsidP="00BA2D74">
+            <w:pPr>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="18"/>
+                <w:szCs w:val="18"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="18"/>
+                <w:szCs w:val="18"/>
+              </w:rPr>
+              <w:t>Totaalprijs excl. (€)</w:t>
+            </w:r>
+            
+            
+            
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="003739DE" w:rsidRPr="00C13BFA" w14:paraId="00A42BF1" w14:textId="77777777" w:rsidTr="00BA2D74">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1650" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="386822DA" w14:textId="77777777" w:rsidR="003739DE" w:rsidRPr="00CE21BE" w:rsidRDefault="003739DE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="both"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4620" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="0E0DD0CD" w14:textId="77777777" w:rsidR="003739DE" w:rsidRPr="00CE21BE" w:rsidRDefault="00CE21BE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="both"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t>Ons voorstel</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="990" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="43100683" w14:textId="77777777" w:rsidR="003739DE" w:rsidRPr="00CE21BE" w:rsidRDefault="003739DE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="right"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1430" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="58D6B8B7" w14:textId="77777777" w:rsidR="003739DE" w:rsidRPr="00CE21BE" w:rsidRDefault="003739DE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="right"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1783" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="40791840" w14:textId="77777777" w:rsidR="003739DE" w:rsidRPr="00CE21BE" w:rsidRDefault="003739DE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="right"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <!--ROWS_START--><w:tr w:rsidR="001D0EC6" w:rsidRPr="0008430F" w14:paraId="4246A247" w14:textId="77777777" w:rsidTr="00BA2D74">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1650" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="4ECDA7A5" w14:textId="4330716A" w:rsidR="001D0EC6" w:rsidRPr="00633F6F" w:rsidRDefault="00992156" w:rsidP="0008430F">
+            <w:pPr>
+              <w:spacing w:line="240" w:lineRule="auto"/>
+              <w:jc w:val="both"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:color w:val="000000"/>
+                <w:lang w:val="en-US" w:eastAsia="fr-BE"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:color w:val="000000"/>
+                <w:lang w:val="en-US" w:eastAsia="fr-BE"/>
+              </w:rPr>
+              <w:t>{{ROW_REF}}</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4620" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="42A53C9C" w14:textId="76588688" w:rsidR="001D0EC6" w:rsidRPr="001D0EC6" w:rsidRDefault="00992156" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="both"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:color w:val="FF0000"/>
+                <w:lang w:val="fr-BE"/>
+              </w:rPr>
+            </w:pPr>
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:lang w:val="fr-BE"/>
+              </w:rPr>
+              <w:t>{{ROW_DESC}}</w:t>
+            </w:r>
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="990" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="5812F414" w14:textId="2978D83F" w:rsidR="001D0EC6" w:rsidRDefault="00992156" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="right"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+                <w:lang w:val="en-US"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+                <w:lang w:val="en-US"/>
+              </w:rPr>
+              <w:t>{{ROW_QTY}}</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1430" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="6A2A8113" w14:textId="64CF8E82" w:rsidR="001D0EC6" w:rsidRDefault="00992156" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="right"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+                <w:lang w:val="en-US"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+                <w:lang w:val="en-US"/>
+              </w:rPr>
+              <w:t>{{ROW_UNIT}}</w:t>
+            </w:r>
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1783" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="7BA69F9F" w14:textId="22652124" w:rsidR="001D0EC6" w:rsidRDefault="00992156" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="right"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+                <w:lang w:val="en-US"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+                <w:lang w:val="en-US"/>
+              </w:rPr>
+              <w:t>{{ROW_TOTAL}}</w:t>
+            </w:r>
+            
+          </w:p>
+        </w:tc>
+      </w:tr><!--ROWS_END-->
+      
+      
+      <w:tr w:rsidR="00CE21BE" w:rsidRPr="00C13BFA" w14:paraId="18B48006" w14:textId="77777777" w:rsidTr="00BA2D74">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1650" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="6AE26C36" w14:textId="77777777" w:rsidR="00CE21BE" w:rsidRPr="00CE21BE" w:rsidRDefault="00CE21BE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="both"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4620" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="0B5E4E81" w14:textId="77777777" w:rsidR="00CE21BE" w:rsidRPr="00CE21BE" w:rsidRDefault="00CE21BE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="both"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="990" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="3BF65A25" w14:textId="77777777" w:rsidR="00CE21BE" w:rsidRPr="00CE21BE" w:rsidRDefault="00CE21BE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="right"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1430" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="74ED0884" w14:textId="77777777" w:rsidR="00CE21BE" w:rsidRPr="00CE21BE" w:rsidRDefault="00CE21BE" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="right"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t>Subtotaal</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1783" w:type="dxa"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="446CB04E" w14:textId="1CCDE49D" w:rsidR="00CE21BE" w:rsidRPr="00CE21BE" w:rsidRDefault="00992156" w:rsidP="00704D3F">
+            <w:pPr>
+              <w:jc w:val="right"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t>{{SUBTOTAL}}</w:t>
+            </w:r>
+            
+            
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00291EDD" w:rsidRPr="00C13BFA" w14:paraId="217E364C" w14:textId="77777777" w:rsidTr="00C13BFA">
+        <w:trPr>
+          <w:trHeight w:val="454"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="7260" w:type="dxa"/>
+            <w:gridSpan w:val="3"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="5FA017EE" w14:textId="77777777" w:rsidR="00291EDD" w:rsidRPr="00C13BFA" w:rsidRDefault="00291EDD" w:rsidP="00BA2D74">
+            <w:pPr>
+              <w:jc w:val="right"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:color w:val="0F243E"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t>Totale prijs excl. BTW (€):</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3213" w:type="dxa"/>
+            <w:gridSpan w:val="2"/>
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="FFFFFF"/>
+              <w:left w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+              <w:right w:val="single" w:sz="4" w:space="0" w:color="D9D9D9"/>
+            </w:tcBorders>
+            <w:shd w:val="clear" w:color="auto" w:fill="D9E2F3"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="1BC2F6AE" w14:textId="4BE30243" w:rsidR="00291EDD" w:rsidRPr="00C13BFA" w:rsidRDefault="00992156" w:rsidP="00BA2D74">
+            <w:pPr>
+              <w:jc w:val="right"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t>{{TOTAL_HT}}</w:t>
+            </w:r>
+            
+            
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="01F5C739" w14:textId="77777777" w:rsidR="003739DE" w:rsidRPr="00C13BFA" w:rsidRDefault="003739DE" w:rsidP="003739DE">
+      <w:pPr>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="34CADAC6" w14:textId="7A6B8C8C" w:rsidR="00DE5B33" w:rsidRPr="00DE5B33" w:rsidRDefault="00FC6BD6" w:rsidP="00DE5B33">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="en-US"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="en-US"/>
+        </w:rPr>
+        <w:t>Incoterm :  </w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:br/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t>BETALINGSVOORWAARDEN EN -METHODE :</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6537B153" w14:textId="77777777" w:rsidR="00DE5B33" w:rsidRPr="00450CF2" w:rsidRDefault="00DE5B33" w:rsidP="00DE5B33">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t>Per overschrijving op onze rekening bij BNP binnen 30 dagen netto na factuurdatum</w:t>
+      </w:r>
+      
+      
+      
+      
+    </w:p>
+    <w:p w14:paraId="249A9D5D" w14:textId="77777777" w:rsidR="00DE5B33" w:rsidRPr="00450CF2" w:rsidRDefault="00DE5B33" w:rsidP="00DE5B33">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:bCs/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t>Bankcode</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t> : 30004</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5A93B4F4" w14:textId="77777777" w:rsidR="00DE5B33" w:rsidRPr="00450CF2" w:rsidRDefault="00DE5B33" w:rsidP="00DE5B33">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:bCs/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t>Kantoorcode</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t> : 02511</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6F91C902" w14:textId="77777777" w:rsidR="00DE5B33" w:rsidRPr="00450CF2" w:rsidRDefault="00DE5B33" w:rsidP="00DE5B33">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:bCs/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t>Rekeningnummer</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t> :  00011697539 - clé rib : 68</w:t>
+      </w:r>
+      
+      
+      
+      
+    </w:p>
+    <w:p w14:paraId="46D93FCC" w14:textId="77777777" w:rsidR="00DE5B33" w:rsidRPr="00450CF2" w:rsidRDefault="00DE5B33" w:rsidP="00DE5B33">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:bCs/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t>IBAN</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t> : FR76 3000 4025 1100 0116 9753 968</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="17714882" w14:textId="77777777" w:rsidR="00DE5B33" w:rsidRPr="00450CF2" w:rsidRDefault="00DE5B33" w:rsidP="00DE5B33">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:bCs/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t>BIC</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+        <w:t> : BNPAFRPPXXX</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4EAD9008" w14:textId="6FF75D12" w:rsidR="002A782B" w:rsidRPr="009B51A4" w:rsidRDefault="002A782B" w:rsidP="00DE5B33">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="-66" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:lang w:val="fr-BE"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="737B6E5A" w14:textId="77777777" w:rsidR="002A782B" w:rsidRDefault="002A782B" w:rsidP="002A782B">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="61455EAA" w14:textId="77777777" w:rsidR="00FC6BD6" w:rsidRPr="00C13BFA" w:rsidRDefault="00FC6BD6" w:rsidP="002A782B">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t xml:space="preserve">Oorsprong : </w:t>
+      </w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>UE</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3D4D9638" w14:textId="61086DF3" w:rsidR="00FC6BD6" w:rsidRPr="00C13BFA" w:rsidRDefault="00FC6BD6" w:rsidP="008F2CFD">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Geldigheid van de offerte :</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> {{VALIDITY}}</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w14:paraId="6488C2D9" w14:textId="08B97F7D" w:rsidR="00F15C54" w:rsidRDefault="00F15C54" w:rsidP="008F2CFD">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Beschikbaarheidstermijn :</w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t xml:space="preserve">  {{DELIVERY_TIME}}</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p w14:paraId="1237D62D" w14:textId="3210CEB7" w:rsidR="001D0EC6" w:rsidRPr="001D0EC6" w:rsidRDefault="001D0EC6" w:rsidP="008F2CFD">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:left="0" w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:color w:val="EE0000"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:bCs/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Opmerkingen</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t> : {{REMARKS}}</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w14:paraId="6DA7FD3C" w14:textId="77777777" w:rsidR="009B1560" w:rsidRPr="00C13BFA" w:rsidRDefault="002A782B" w:rsidP="009B1560">
+      <w:pPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+        <w:br w:type="page"/>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="60AAD10B" w14:textId="77777777" w:rsidR="009B1560" w:rsidRPr="00C13BFA" w:rsidRDefault="009B1560" w:rsidP="009B1560">
+      <w:pPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:bCs/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:bCs/>
+        </w:rPr>
+        <w:t>Algemene verkoopvoorwaarden</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="142282B8" w14:textId="77777777" w:rsidR="007A645A" w:rsidRPr="007A645A" w:rsidRDefault="007A645A" w:rsidP="007A645A">
+      <w:pPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="1" w:name="_Hlk200028802"/>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+        <w:t>Deze offerte is onderworpen aan de Algemene Verkoopvoorwaarden (AVV) van BWT Pharma &amp; Biotech, raadpleegbaar op onze website:</w:t>
+      </w:r>
+      <w:hyperlink r:id="rId13" w:history="1">
+        <w:r>
+          <w:rPr>
+            <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          </w:rPr>
+          <w:t>https://www.bwt-pharma.com/fr/cgv</w:t>
+        </w:r>
+      </w:hyperlink>
+    </w:p>
+    <w:bookmarkEnd w:id="1"/>
+    <w:p w14:paraId="0AFD79A8" w14:textId="77777777" w:rsidR="009B1560" w:rsidRPr="00C13BFA" w:rsidRDefault="009B1560" w:rsidP="009B1560">
+      <w:pPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+        <w:t>Deze AVV dekken alle activiteiten van ons bedrijf. De voor u relevante bepalingen zijn:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3930C6F9" w14:textId="77777777" w:rsidR="009B1560" w:rsidRPr="00C13BFA" w:rsidRDefault="009B1560" w:rsidP="009B1560">
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="14"/>
+        </w:numPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+        <w:t>Titel 1: Gemeenschappelijke bepalingen</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1F4E06FD" w14:textId="77777777" w:rsidR="009B1560" w:rsidRPr="00C13BFA" w:rsidRDefault="009B1560" w:rsidP="009B1560">
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="14"/>
+        </w:numPr>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:eastAsia="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        </w:rPr>
+        <w:t>Titel 2: Specifieke bepalingen, Hoofdstuk 3: Export - Internationale verkopen</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0F6EEB29" w14:textId="77777777" w:rsidR="00FC6BD6" w:rsidRPr="00C13BFA" w:rsidRDefault="00FC6BD6" w:rsidP="00FC6BD6">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="2D402FCE" w14:textId="77777777" w:rsidR="00FC6BD6" w:rsidRPr="00C13BFA" w:rsidRDefault="00FC6BD6" w:rsidP="00FC6BD6">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+          <w:u w:val="single"/>
+        </w:rPr>
+        <w:t>Aanvullende informatie :</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Het voorgestelde materiaal moet worden gevalideerd na ontvangst van een analyse van uw ruwe water.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1276B640" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="00B16CCE" w:rsidP="00FC6BD6">
+      <w:pPr>
+        <w:pStyle w:val="Paragraphedeliste"/>
+        <w:ind w:right="-428"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:i/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="6F3A6281" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="00B16CCE" w:rsidP="00B16CCE">
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Uw adres :</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="0" w:type="auto"/>
+        <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="4676"/>
+        <w:gridCol w:w="4676"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w14:paraId="1BB57647" w14:textId="77777777" w:rsidTr="00F67EC5">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4676" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="2DE1E3FA" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="00B16CCE" w:rsidP="00F67EC5">
+            <w:pPr>
+              <w:ind w:left="-109"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t>Levering adres</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4676" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="4DF3C410" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="00B16CCE" w:rsidP="00F67EC5">
+            <w:pPr>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:b/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t>Facturatie adres</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w14:paraId="3D26ECF6" w14:textId="77777777" w:rsidTr="00F67EC5">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4676" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="1B873AD1" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="00B16CCE" w:rsidP="00F67EC5">
+            <w:pPr>
+              <w:ind w:left="-109"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4676" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="2DE8202B" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="004266FD" w:rsidP="00F67EC5">
+            <w:pPr>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t>{{DELIVERY_LINE1}}</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w14:paraId="4C1C48F6" w14:textId="77777777" w:rsidTr="00F67EC5">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4676" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="195D5CF5" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="00B16CCE" w:rsidP="00F67EC5">
+            <w:pPr>
+              <w:ind w:left="-109"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4676" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="2DC3D056" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="004266FD" w:rsidP="00F67EC5">
+            <w:pPr>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t>{{DELIVERY_LINE2}}</w:t>
+            </w:r>
+            
+            
+            
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w14:paraId="3DDCEA02" w14:textId="77777777" w:rsidTr="00F67EC5">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4676" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="7427D769" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="00B16CCE" w:rsidP="00F67EC5">
+            <w:pPr>
+              <w:ind w:left="-109"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4676" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="377FD360" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="004266FD" w:rsidP="00F67EC5">
+            <w:pPr>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t>{{DELIVERY_LINE3}}</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w14:paraId="7643F734" w14:textId="77777777" w:rsidTr="00F67EC5">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4676" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="5F0A2A4A" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="00B16CCE" w:rsidP="00F67EC5">
+            <w:pPr>
+              <w:ind w:left="-109"/>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4676" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="24053160" w14:textId="77777777" w:rsidR="00B16CCE" w:rsidRPr="00C13BFA" w:rsidRDefault="00CE21BE" w:rsidP="00F67EC5">
+            <w:pPr>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+                <w:sz w:val="20"/>
+                <w:szCs w:val="20"/>
+              </w:rPr>
+              <w:t>{{DELIVERY_LINE4}}</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="286F8319" w14:textId="77777777" w:rsidR="00980461" w:rsidRDefault="004F37C8" w:rsidP="004F37C8">
+      <w:pPr>
+        <w:autoSpaceDE w:val="0"/>
+        <w:autoSpaceDN w:val="0"/>
+        <w:adjustRightInd w:val="0"/>
+        <w:spacing w:line="240" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="59051DA3" w14:textId="77777777" w:rsidR="00325336" w:rsidRPr="00325336" w:rsidRDefault="00325336" w:rsidP="00325336">
+      <w:pPr>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="344EE1F6" w14:textId="77777777" w:rsidR="00325336" w:rsidRPr="00325336" w:rsidRDefault="00325336" w:rsidP="00325336">
+      <w:pPr>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="513F7BD9" w14:textId="77777777" w:rsidR="00325336" w:rsidRDefault="00325336" w:rsidP="00325336">
+      <w:pPr>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="0B7F19BD" w14:textId="78B86647" w:rsidR="00325336" w:rsidRPr="00325336" w:rsidRDefault="00325336" w:rsidP="00325336">
+      <w:pPr>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:lang w:val="en-US"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>(Offerte num :</w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> {{OFFER_FULL_NUMBER}}</w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>)</w:t>
+      </w:r>
+    </w:p>
+    <w:sectPr w:rsidR="00325336" w:rsidRPr="00325336" w:rsidSect="00EB1BAD">
+      <w:type w:val="continuous"/>
+      <w:pgSz w:w="11906" w:h="16838"/>
+      <w:pgMar w:top="1134" w:right="849" w:bottom="709" w:left="1418" w:header="539" w:footer="346" w:gutter="0"/>
+      <w:cols w:space="708"/>
+      <w:docGrid w:linePitch="360"/>
+    </w:sectPr>
+  </w:body>
+</w:document>
