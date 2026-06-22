@@ -5,7 +5,7 @@ services:
       - "3099:3000"
     volumes:
       - ./backend/data:/app/backend/data
-      - C:\Users\Nico\Downloads:/app/output
+      - ${OUTPUT_HOST_DIR:-./output}:/app/output
     environment:
       - PORT=3000
       - OUTPUT_DIR=/app/output
